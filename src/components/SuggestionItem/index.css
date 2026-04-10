@@ -1,0 +1,17 @@
+/* Write your CSS here */
+.listContainer {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+
+  padding-right: 10px;
+}
+.arrow {
+  height: 20px;
+  cursor: pointer;
+  outline: none;
+}
+.arrow-btn{
+  border: 0px solid white;
+  background-color:white  ;
+}

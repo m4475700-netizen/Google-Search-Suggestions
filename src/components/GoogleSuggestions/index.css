@@ -1,0 +1,32 @@
+/* Write your CSS here */
+
+.bgContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+.imgStyle {
+  height: 150px;
+}
+.searchIcon {
+  height: 20px;
+}
+.cardContainer {
+  width: 70%;
+  margin: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+  padding: 5px;
+}
+.inputConatiner {
+  display: flex;
+  padding: 10px;
+}
+.inputStyle {
+  border-width: 0px;
+  font-size: 15px;
+  width: 80vw;
+  color: #bfbfbf;
+}
